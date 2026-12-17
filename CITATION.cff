@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this dataset or code, please cite the article and this record."
+title: "Morocco Sentinel-2 LULC: reference masks, spatial folds and code"
+type: dataset
+version: 1.0.0
+date-released: 2026-12-17
+license: CC-BY-4.0
+authors:
+  - family-names: Abrouch
+    given-names: Jbrane
+    orcid: "https://orcid.org/0009-0009-5621-1310"
+    affiliation: "Scientific Research and Innovation Laboratory, Ibn Tofail University, Kenitra, Morocco"
+  - family-names: Korchiyne
+    given-names: Redouan
+    orcid: "https://orcid.org/0009-0005-2554-8130"
+    affiliation: "Scientific Research and Innovation Laboratory, Ibn Tofail University, Kenitra, Morocco"
+  - family-names: Aafir
+    given-names: Zineb
+    orcid: "https://orcid.org/0009-0007-9632-7719"
+    affiliation: "Laboratory of Geology, Water and Environment, Faculty of Sciences, Mohammed V University in Rabat, Rabat, Morocco"
+keywords:
+  - land use and land cover
+  - semantic segmentation
+  - Sentinel-2
+  - Morocco
+  - spatial cross-validation

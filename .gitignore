@@ -1,0 +1,6 @@
+*.tif
+*.tar
+*.npy
+__pycache__/
+.ipynb_checkpoints/
+out/
