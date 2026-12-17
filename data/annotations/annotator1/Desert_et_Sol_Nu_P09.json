@@ -1,0 +1,35 @@
+{
+ "version": "5.2.1",
+ "flags": {},
+ "shapes": [
+  {
+   "label": "barren",
+   "points": [
+    [
+     2341.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     2357.0
+    ],
+    [
+     2341.0,
+     2357.0
+    ]
+   ],
+   "group_id": null,
+   "description": "",
+   "shape_type": "polygon",
+   "flags": {}
+  }
+ ],
+ "imagePath": "Desert_et_Sol_Nu_P09.png",
+ "imageData": null,
+ "imageHeight": 2358,
+ "imageWidth": 2342
+}

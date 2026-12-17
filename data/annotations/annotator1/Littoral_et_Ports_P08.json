@@ -1,0 +1,35 @@
+{
+ "version": "5.2.1",
+ "flags": {},
+ "shapes": [
+  {
+   "label": "barren",
+   "points": [
+    [
+     0.0,
+     0.0
+    ],
+    [
+     2258.0,
+     0.0
+    ],
+    [
+     2258.0,
+     2273.0
+    ],
+    [
+     0.0,
+     2273.0
+    ]
+   ],
+   "group_id": null,
+   "description": "",
+   "shape_type": "polygon",
+   "flags": {}
+  }
+ ],
+ "imagePath": "Littoral_et_Ports_P08.png",
+ "imageData": null,
+ "imageHeight": 2274,
+ "imageWidth": 2259
+}

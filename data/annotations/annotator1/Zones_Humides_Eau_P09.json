@@ -1,0 +1,35 @@
+{
+ "version": "5.2.1",
+ "flags": {},
+ "shapes": [
+  {
+   "label": "barren",
+   "points": [
+    [
+     0.0,
+     0.0
+    ],
+    [
+     2416.0,
+     0.0
+    ],
+    [
+     2416.0,
+     2432.0
+    ],
+    [
+     0.0,
+     2432.0
+    ]
+   ],
+   "group_id": null,
+   "description": "",
+   "shape_type": "polygon",
+   "flags": {}
+  }
+ ],
+ "imagePath": "Zones_Humides_Eau_P09.png",
+ "imageData": null,
+ "imageHeight": 2433,
+ "imageWidth": 2417
+}
