@@ -1,0 +1,211 @@
+{
+ "fold_of": {
+  "Agriculture_Irriguee_P04": 0,
+  "Desert_et_Sol_Nu_P00": 0,
+  "Desert_et_Sol_Nu_P01": 0,
+  "Desert_et_Sol_Nu_P07": 0,
+  "Desert_et_Sol_Nu_P08": 0,
+  "Foret_et_Montagne_P01": 0,
+  "Foret_et_Montagne_P04": 0,
+  "Foret_et_Montagne_P07": 0,
+  "Urbain_Dense_P01": 0,
+  "Urbain_Dense_P02": 0,
+  "Zones_Humides_Eau_P00": 0,
+  "Zones_Humides_Eau_P06": 0,
+  "Desert_et_Sol_Nu_P02": 1,
+  "Desert_et_Sol_Nu_P09": 1,
+  "Foret_et_Montagne_P05": 1,
+  "Foret_et_Montagne_P08": 1,
+  "Foret_et_Montagne_P09": 1,
+  "Littoral_et_Ports_P05": 1,
+  "Littoral_et_Ports_P09": 1,
+  "Urbain_Dense_P00": 1,
+  "Urbain_Dense_P04": 1,
+  "Urbain_Dense_P06": 1,
+  "Agriculture_Irriguee_P00": 2,
+  "Agriculture_Irriguee_P01": 2,
+  "Agriculture_Irriguee_P06": 2,
+  "Agriculture_Irriguee_P08": 2,
+  "Desert_et_Sol_Nu_P03": 2,
+  "Desert_et_Sol_Nu_P06": 2,
+  "Foret_et_Montagne_P00": 2,
+  "Foret_et_Montagne_P02": 2,
+  "Littoral_et_Ports_P03": 2,
+  "Littoral_et_Ports_P07": 2,
+  "Urbain_Dense_P07": 2,
+  "Urbain_Dense_P08": 2,
+  "Urbain_Dense_P09": 2,
+  "Zones_Humides_Eau_P03": 2,
+  "Zones_Humides_Eau_P04": 2,
+  "Agriculture_Irriguee_P07": 3,
+  "Agriculture_Irriguee_P09": 3,
+  "Desert_et_Sol_Nu_P04": 3,
+  "Foret_et_Montagne_P03": 3,
+  "Littoral_et_Ports_P01": 3,
+  "Littoral_et_Ports_P02": 3,
+  "Littoral_et_Ports_P04": 3,
+  "Littoral_et_Ports_P06": 3,
+  "Urbain_Dense_P03": 3,
+  "Zones_Humides_Eau_P05": 3,
+  "Zones_Humides_Eau_P07": 3,
+  "Zones_Humides_Eau_P08": 3,
+  "Agriculture_Irriguee_P02": 4,
+  "Agriculture_Irriguee_P03": 4,
+  "Agriculture_Irriguee_P05": 4,
+  "Desert_et_Sol_Nu_P05": 4,
+  "Foret_et_Montagne_P06": 4,
+  "Littoral_et_Ports_P00": 4,
+  "Littoral_et_Ports_P08": 4,
+  "Urbain_Dense_P05": 4,
+  "Zones_Humides_Eau_P01": 4,
+  "Zones_Humides_Eau_P02": 4,
+  "Zones_Humides_Eau_P09": 4
+ },
+ "group_of": {
+  "Agriculture_Irriguee_P00": 0,
+  "Agriculture_Irriguee_P01": 36,
+  "Agriculture_Irriguee_P02": 1,
+  "Agriculture_Irriguee_P03": 38,
+  "Agriculture_Irriguee_P04": 30,
+  "Agriculture_Irriguee_P05": 33,
+  "Agriculture_Irriguee_P06": 2,
+  "Agriculture_Irriguee_P07": 24,
+  "Agriculture_Irriguee_P08": 36,
+  "Agriculture_Irriguee_P09": 3,
+  "Desert_et_Sol_Nu_P00": 4,
+  "Desert_et_Sol_Nu_P01": 5,
+  "Desert_et_Sol_Nu_P02": 6,
+  "Desert_et_Sol_Nu_P03": 7,
+  "Desert_et_Sol_Nu_P04": 8,
+  "Desert_et_Sol_Nu_P05": 9,
+  "Desert_et_Sol_Nu_P06": 25,
+  "Desert_et_Sol_Nu_P07": 10,
+  "Desert_et_Sol_Nu_P08": 11,
+  "Desert_et_Sol_Nu_P09": 12,
+  "Foret_et_Montagne_P00": 13,
+  "Foret_et_Montagne_P01": 37,
+  "Foret_et_Montagne_P02": 13,
+  "Foret_et_Montagne_P03": 14,
+  "Foret_et_Montagne_P04": 15,
+  "Foret_et_Montagne_P05": 16,
+  "Foret_et_Montagne_P06": 17,
+  "Foret_et_Montagne_P07": 18,
+  "Foret_et_Montagne_P08": 19,
+  "Foret_et_Montagne_P09": 20,
+  "Littoral_et_Ports_P00": 21,
+  "Littoral_et_Ports_P01": 23,
+  "Littoral_et_Ports_P02": 31,
+  "Littoral_et_Ports_P03": 22,
+  "Littoral_et_Ports_P04": 23,
+  "Littoral_et_Ports_P05": 28,
+  "Littoral_et_Ports_P06": 24,
+  "Littoral_et_Ports_P07": 25,
+  "Littoral_et_Ports_P08": 26,
+  "Littoral_et_Ports_P09": 27,
+  "Urbain_Dense_P00": 28,
+  "Urbain_Dense_P01": 29,
+  "Urbain_Dense_P02": 30,
+  "Urbain_Dense_P03": 31,
+  "Urbain_Dense_P04": 32,
+  "Urbain_Dense_P05": 33,
+  "Urbain_Dense_P06": 34,
+  "Urbain_Dense_P07": 35,
+  "Urbain_Dense_P08": 36,
+  "Urbain_Dense_P09": 40,
+  "Zones_Humides_Eau_P00": 37,
+  "Zones_Humides_Eau_P01": 38,
+  "Zones_Humides_Eau_P02": 39,
+  "Zones_Humides_Eau_P03": 36,
+  "Zones_Humides_Eau_P04": 40,
+  "Zones_Humides_Eau_P05": 41,
+  "Zones_Humides_Eau_P06": 30,
+  "Zones_Humides_Eau_P07": 42,
+  "Zones_Humides_Eau_P08": 43,
+  "Zones_Humides_Eau_P09": 44
+ },
+ "pairs": [
+  [
+   "Urbain_Dense_P09",
+   "Zones_Humides_Eau_P04",
+   0.4703543046430936
+  ],
+  [
+   "Littoral_et_Ports_P05",
+   "Urbain_Dense_P00",
+   0.44563761483714487
+  ],
+  [
+   "Littoral_et_Ports_P02",
+   "Urbain_Dense_P03",
+   0.41780670174466905
+  ],
+  [
+   "Desert_et_Sol_Nu_P06",
+   "Littoral_et_Ports_P07",
+   0.3231276002088481
+  ],
+  [
+   "Agriculture_Irriguee_P08",
+   "Zones_Humides_Eau_P03",
+   0.31293595434369054
+  ],
+  [
+   "Agriculture_Irriguee_P01",
+   "Agriculture_Irriguee_P08",
+   0.25581627067631474
+  ],
+  [
+   "Foret_et_Montagne_P00",
+   "Foret_et_Montagne_P02",
+   0.2557830735900482
+  ],
+  [
+   "Agriculture_Irriguee_P04",
+   "Zones_Humides_Eau_P06",
+   0.2542840753786153
+  ],
+  [
+   "Agriculture_Irriguee_P04",
+   "Urbain_Dense_P02",
+   0.22860315837801784
+  ],
+  [
+   "Agriculture_Irriguee_P01",
+   "Urbain_Dense_P08",
+   0.17587296804305652
+  ],
+  [
+   "Foret_et_Montagne_P01",
+   "Zones_Humides_Eau_P00",
+   0.14857610887096775
+  ],
+  [
+   "Agriculture_Irriguee_P05",
+   "Urbain_Dense_P05",
+   0.12470472721180363
+  ],
+  [
+   "Agriculture_Irriguee_P07",
+   "Littoral_et_Ports_P06",
+   0.1182845262592802
+  ],
+  [
+   "Littoral_et_Ports_P01",
+   "Littoral_et_Ports_P04",
+   0.0886632657488286
+  ],
+  [
+   "Urbain_Dense_P02",
+   "Zones_Humides_Eau_P06",
+   0.04708177313081256
+  ],
+  [
+   "Agriculture_Irriguee_P03",
+   "Zones_Humides_Eau_P01",
+   0.013875513610683102
+  ]
+ ],
+ "n_folds": 5,
+ "seed": 42,
+ "sklearn": "1.6.1"
+}
